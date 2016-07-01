@@ -1,9 +1,14 @@
 # main file
 This project is composed of a **main.c** file and five included library:
+
 1. **asf.h** for **ATxmega** drivers and services
+
 2. **init.h** for initiating the microcontroller 
+
 3. **nrf24l01.h** is a driver for using **nRF24l01** wireless IC
+
 4. **controller.h** In this library is written a controller and an observer which is used for controlling robot movements
+
 5. **functions.h** There is some functions related to :
   *  Wireless communication
   * Monitoring robot state
