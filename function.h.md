@@ -3,7 +3,7 @@
 
 Libraries which are used in **function.c** :
 
-```
+```c
 #include <asf.h>
 #include "init.h"
 #include "nrf24l01.h"
@@ -38,7 +38,7 @@ Task of each function :
 13. ```motors_current_check```: ...
 
 
-```
+```c
 void data_transmission ( void ) ;  
 void fpga_connection ( void ) ;
 void wireless_connection ( void ) ;
@@ -55,7 +55,7 @@ void motors_current_check(void);
 ```
 Some definitions:
 
-```
+```c
 #define high 1
 #define	low	 0
 
@@ -68,13 +68,15 @@ Some definitions:
 
 ### Data_Flow
 This enum variable controls the sequence of functions' execution in the main function.
-```
+
+```c
 enum Data_Flow {new_wireless_data , new_jyro_data , new_controller_loop , packing_data , communication , unpacking_data , other_programs };
 ```
 ### HL, FHL and Robot_Data
 HL and FHL are two new defined types. They are very useful when we want send or receive a 16-bit length variable through a 8-bit length protocol.
 Robot_Data contains all data which describe the status of a robot.
-```
+
+```c
 typedef union High_Low{
 	uint8_t byte[2] ;
 	int16_t full ;
@@ -166,7 +168,7 @@ struct Robot_Data
 ```
 Address, buffers and counter for connection between Atxmega64 and FPGA and also between ATxmega64 and nRF24l01.
 
-```
+```c
 //! FPGA connection variables
 extern uint8_t send_packet[40];
 extern uint8_t receive_packet[40];
@@ -182,7 +184,7 @@ extern char Address[_Address_Width];
 ### Management and Monitoring
 These variables are used for managing and monitoring a robot hardware.
 
-```
+```c
 //! System variables
 extern int summer;
 struct free_wheel_cause
@@ -207,7 +209,7 @@ extern uint64_t seconds;
 ```
 #### Management and Monitoring of kick board
 
-```
+```c
 //! boost & buck variables
 enum last_kick_order {no_order ,sensor_kick ,kick , button_kick};
 struct boost_buck_status
@@ -223,7 +225,8 @@ struct boost_buck_status
 extern struct boost_buck_status bbs;
 ```
 You may need these in debugging :)
-```
+
+```c
 
 //! Test variables
 extern int test ;
