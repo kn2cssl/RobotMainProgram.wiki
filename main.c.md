@@ -172,7 +172,7 @@ All other remaining programs execute in this state:
 
 :three: **battery_voltage_update()** filters ADC values and converts it to voltage.
 
-:foure: **boost_buck_manager()** manages the kick board. Charges capacitors to 200V and discharges them in chip or kick solenoid for chipping or kicking.
+:four: **boost_buck_manager()** manages the kick board. Charges capacitors to 200V and discharges them in chip or kick solenoid for chipping or kicking.
 
 :five: **motors_current_check()** converts ADC outputs to current values. It also checks motors status whether any of them is in danger of over current.
 
