@@ -513,3 +513,31 @@ inline void free_wheel_function ( void )
 }
 
 ```
+##  Timer_on(void)  and  Timer_show (void) 
+
+These two functions together works like a stopwatch.
+```c
+//starting counter
+
+inline void Timer_on(void)
+
+{
+
+ TCE0_CNT = 0 ;
+
+ TCE1_CNT = 0 ;
+
+}
+
+
+inline void Timer_show (void)
+
+{
+
+ cycle_time_us = TCE1_CNT * 1e+3 + TCE0_CNT * 2 ;
+
+ cycle_time_s = TCE1_CNT/1000.0 + TCE0_CNT/500000.0 ;
+
+}
+
+```
