@@ -44,9 +44,6 @@ void spi_init(void)
 ```
 
 ## nrf_init ()
-We shoud wait 100 ms before initiating nrf24l01(acccording to **power ramp up time**).
-
-![power ramp up time](https://github.com/kn2cssl/RobotMainProgram/blob/master/image/nrf24l01_poweronreset.bmp)
 
 ```NRF24L01_Init_milad``` :
 
